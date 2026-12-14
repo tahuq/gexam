@@ -1,0 +1,5 @@
+{
+  "name": "gexam",
+  "version": "0.1.0",
+  "description": "Charset param checks for media types (typescript, single file, no dependencies)"
+}
